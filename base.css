@@ -62,14 +62,16 @@ canvas {
   color: var(--muted);
 }
 
+/* Email and LinkedIn, under the employers so they are always in reach. */
 .links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px clamp(24px, 3vw, 40px);
+  gap: 4px clamp(20px, 2.4vw, 32px);
+  margin-top: 0.7em;
 }
 
 .link {
-  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  font-size: clamp(0.92rem, 1.05vw, 1rem);
   color: var(--text);
   text-decoration: none;
   display: inline-flex;

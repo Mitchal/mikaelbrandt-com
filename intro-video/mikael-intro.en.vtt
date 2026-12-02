@@ -1,0 +1,41 @@
+WEBVTT
+
+NOTE
+Cue times follow the pauses ffmpeg's silencedetect found in the audio
+(noise -35dB, at least 0.25s), so each cue starts and ends on a breath.
+
+00:00:00.460 --> 00:00:05.100
+I've been working with building software products
+for over 15 years.
+
+00:00:05.510 --> 00:00:09.250
+Recently I've been outsourcing
+all the actual typing to Claude,
+
+00:00:09.400 --> 00:00:12.750
+but for the most part the knowledge
+of those fifteen years
+
+00:00:12.920 --> 00:00:16.400
+has not been about typing code,
+but rather
+
+00:00:16.790 --> 00:00:20.000
+how to identify the true bottlenecks
+in a product,
+
+00:00:20.410 --> 00:00:25.700
+both on the business side
+and on the technical side.
+
+00:00:25.950 --> 00:00:31.000
+And that's what I can help you with
+today as well.
+
+00:00:31.160 --> 00:00:34.000
+I'm Mikael, I live in
+the Swedish countryside
+
+00:00:34.240 --> 00:00:37.600
+and I would love your help
+to pay my bills!

@@ -65,8 +65,6 @@
   max-width: 42rem;
 }
 
-.answer .links { padding-top: 4px; }
-
 @media (prefers-reduced-motion: reduce) {
   .track { animation: none !important; }
 }

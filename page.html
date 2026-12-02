@@ -17,13 +17,21 @@
 <link rel="stylesheet" href="{{root}}fold.css">
 <link rel="stylesheet" href="{{root}}answer.css">
 <link rel="stylesheet" href="{{root}}contact/contact.css">
+<link rel="stylesheet" href="{{root}}intro-video/intro-video.css">
 </head>
 <body>
 <canvas id="rings" aria-hidden="true"></canvas>
 <section class="fork" aria-labelledby="fork-title">
   <header class="masthead">
-    <h1 class="site-head"><a href="{{home}}">Mikael Brandt</a> <span class="role">{{role}}</span></h1>
-    <p class="employers">{{employers}}</p>
+    <div class="who">
+      <h1 class="site-head"><a href="{{home}}">Mikael Brandt</a> <span class="role">{{role}}</span></h1>
+      <p class="employers">{{employers}}</p>
+      <nav class="links" aria-label="{{contact_label}}">
+        <a class="link" href="https://www.linkedin.com/in/mikael-brandt/" rel="me">LinkedIn</a>
+        <a class="link" href="mailto:{{email}}">{{email}}</a>
+      </nav>
+    </div>
+    {{intro_video}}
   </header>
   <div class="fork-body">
     <h2 class="kicker" id="fork-title">{{fork_kicker}}</h2>
@@ -82,10 +90,6 @@
         </div>
         <p class="contact-status" role="status" tabindex="-1"></p>
       </form>
-      <nav class="links" aria-label="{{contact_label}}">
-        <a class="link" href="mailto:{{email}}">{{email}}</a>
-        <a class="link" href="https://www.linkedin.com/in/mikael-brandt/" rel="me">LinkedIn</a>
-      </nav>
     </section>
   </div>
 </section>
